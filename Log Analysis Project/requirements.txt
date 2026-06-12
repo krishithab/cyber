@@ -1,0 +1,8 @@
+pandas
+streamlit
+plotly
+wordcloud
+matplotlib
+networkx
+pyvis
+scikit-learn
